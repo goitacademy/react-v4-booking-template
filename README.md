@@ -7,11 +7,11 @@
 - проєкт на Vite: React, TypeScript, React Compiler, ESLint;
 - встановлені `modern-normalize`, `react-hook-form`, `zod`, `@hookform/resolvers` і `sonner`; у `src/main.tsx` підключено `modern-normalize` і глобальні стилі `src/index.css`;
 - аліас `@/` для папки `src`: імпорти з інших папок пиши через `@/`, файли з тієї ж папки — через `./`;
-- компонент `App` у `src/components/App/App.tsx`;
+- компоненти `App` і `BookingForm` з готовою розміткою;
 - готові стилі всіх компонентів у файлах `.module.css` у папках `src/components`;
 - файл `.env.example` з адресою бекенду; `.env` уже додано в `.gitignore`.
 
-Стилі писати не треба. Файли компонентів `.tsx`, сервіс запитів, типи і `src/vite-env.d.ts` ти створюєш сам.
+Стилі писати не треба. Компоненти `App` і `BookingForm` уже мають розмітку і стилі, ти додаєш до них логіку. Сервіс запитів, типи і `src/vite-env.d.ts` ти створюєш сам.
 
 ## Як почати
 
